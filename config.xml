@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.tecnoelectric.simulador.nom001" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>TECNOELECTRIC NOM-001</name>
+    <description>Simulador Eléctrico Residencial NOM-001-SEDE / CFE</description>
+    <author email="soporte@tecnoelectric.app" href="https://tecnoelectric.app">
+        TECNOELECTRIC
+    </author>
+    <content src="index.html" />
+    <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <preference name="Orientation" value="landscape" />
+    <preference name="Fullscreen" value="true" />
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="AndroidMinSdkVersion" value="24" />
+    <preference name="AndroidTargetSdkVersion" value="34" />
+</widget>

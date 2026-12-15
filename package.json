@@ -1,0 +1,18 @@
+{
+  "name": "tecnoelectric-simulador-nom",
+  "version": "1.0.0",
+  "description": "Simulador Eléctrico Residencial NOM-001-SEDE / CFE para Android",
+  "main": "www/index.html",
+  "scripts": {
+    "android:init": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

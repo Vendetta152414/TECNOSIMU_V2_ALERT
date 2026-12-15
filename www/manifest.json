@@ -1,0 +1,18 @@
+{
+  "name": "TECNOELECTRIC — Simulador Eléctrico NOM-001-SEDE",
+  "short_name": "TECNOELECTRIC",
+  "description": "Simulador eléctrico residencial NOM-001-SEDE y CFE.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#09090b",
+  "theme_color": "#facc15",
+  "icons": [
+    {
+      "src": "icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
