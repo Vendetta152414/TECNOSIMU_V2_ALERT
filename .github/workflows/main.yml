@@ -6,9 +6,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: ./TECNOELECTRIC_V2_ALERT
 
     steps:
       - name: Descargar repositorio
@@ -32,7 +29,7 @@ jobs:
           npx cap sync android
 
       - name: Compilar APK Debug
-        working-directory: ./TECNOELECTRIC_V2_ALERT/android
+        working-directory: ./android
         run: |
           chmod +x gradlew
           ./gradlew assembleDebug
@@ -41,4 +38,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: TECNOELECTRIC-APK
-          path: TECNOELECTRIC_V2_ALERT/android/app/build/outputs/apk/debug/app-debug.apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
