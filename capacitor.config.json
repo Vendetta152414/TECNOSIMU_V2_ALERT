@@ -1,6 +1,6 @@
 {
   "appId": "com.tecnoelectric.simulador.nom001",
-  "appName": "TECNOELECTRIC NOM-001",
+  "appName": "TECNOELECTRIC_V2",
   "webDir": "www",
   "bundledWebRuntime": false,
   "server": {
