@@ -1,0 +1,44 @@
+name: Compilar APK Android
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./TECNOELECTRIC_V2_ALERT
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Instalar Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Instalar dependencias y preparar Android
+        run: |
+          npm install
+          npx cap add android || true
+          npx cap sync android
+
+      - name: Compilar APK Debug
+        working-directory: ./TECNOELECTRIC_V2_ALERT/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Subir APK generado
+        uses: actions/upload-artifact@v4
+        with:
+          name: TECNOELECTRIC-APK
+          path: TECNOELECTRIC_V2_ALERT/android/app/build/outputs/apk/debug/app-debug.apk
